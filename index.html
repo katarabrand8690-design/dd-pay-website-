@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a3d">
+  <title>DDPay Help Desk</title>
+  <style>
+    :root{--navy:#071a3d;--blue:#1457c5;--cyan:#19c4d8;--ink:#14213d;--muted:#63718a;--bg:#f3f6fb}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+    .hero{background:linear-gradient(145deg,#061536,#123e91 65%,#087bba);color:#fff;padding:34px 20px 42px;text-align:center;border-radius:0 0 28px 28px}
+    .logo{width:82px;height:82px;margin:0 auto 14px;border-radius:24px;background:linear-gradient(135deg,#fff,#bfeeff);display:grid;place-items:center;color:#0b347a;font-size:27px;font-weight:900;box-shadow:0 10px 28px #00102c66}
+    h1{font-size:27px;margin:8px 0} .hero p{margin:8px 0 0;color:#dceaff;font-size:14px}
+    .wrap{max-width:620px;margin:-18px auto 30px;padding:0 16px}
+    .notice{background:#fff;border:1px solid #e3eaf4;border-radius:14px;padding:13px 15px;color:#59677d;font-size:13px;line-height:1.5;box-shadow:0 5px 18px #14213d0b}
+    h2{font-size:19px;margin:24px 4px 13px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .item{background:#fff;border:1px solid #e5ebf4;border-radius:16px;padding:17px 14px;text-decoration:none;color:var(--ink);box-shadow:0 5px 18px #14213d0b;min-height:105px;display:flex;flex-direction:column;justify-content:center;gap:8px;transition:transform .15s}
+    .item:active{transform:scale(.98)} .emoji{font-size:24px}.item strong{font-size:15px}.item small{color:var(--muted);font-size:12px}
+    .support{display:block;text-align:center;margin-top:18px;padding:17px;border-radius:16px;background:linear-gradient(100deg,#0878c9,#1247a5);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 8px 20px #1247a533}
+    .support span{display:block;font-size:12px;font-weight:400;color:#e1f1ff;margin-top:5px}
+    footer{text-align:center;color:#718098;font-size:11px;line-height:1.6;padding:18px 10px 28px}
+    @media(max-width:360px){.grid{grid-template-columns:1fr}.hero{padding-top:28px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="logo" aria-label="DDPay Help Desk">DD</div>
+    <h1>DDPay Customer Help Desk</h1>
+    <p>अपनी समस्या चुनें और सहायता टीम से संपर्क करें</p>
+  </header>
+  <main class="wrap">
+    <div class="notice"><strong>महत्वपूर्ण सुरक्षा सूचना:</strong> यह एक स्वतंत्र सहायता पेज है, आधिकारिक DDPay वेबसाइट होने का दावा नहीं करता। यहाँ कोई पासवर्ड, OTP, UPI PIN, कार्ड PIN या बैंकिंग जानकारी न दें।</div>
+    <h2>आपको किस समस्या में मदद चाहिए?</h2>
+    <section class="grid" aria-label="Support topics">
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">🛍️</span><strong>Selling Issue</strong><small>सेलिंग से जुड़ी समस्या</small></a>
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">💳</span><strong>Deposit Issue</strong><small>डिपॉजिट से जुड़ी समस्या</small></a>
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">🛡️</span><strong>Risk Issue</strong><small>रिस्क से जुड़ी समस्या</small></a>
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">⏳</span><strong>Pending Issue</strong><small>पेंडिंग ट्रांजैक्शन</small></a>
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">🔄</span><strong>UPI Change</strong><small>UPI अपडेट संबंधी सहायता</small></a>
+      <a class="item" href="https://t.me/DDPay010"><span class="emoji">💬</span><strong>Other Support</strong><small>अन्य सवाल या समस्या</small></a>
+    </section>
+    <a class="support" href="https://t.me/DDPay010" target="_blank" rel="noopener noreferrer">
+      Telegram पर सहायता लें
+      <span>@DDPay010 · Telegram खुल जाएगा</span>
+    </a>
+    <footer>यह पेज केवल सहायता अनुरोध को Telegram पर भेजता है। भुगतान, अकाउंट या पहचान की पुष्टि केवल संबंधित सेवा के आधिकारिक और सत्यापित माध्यम से करें।</footer>
+  </main>
+</body>
+</html>
